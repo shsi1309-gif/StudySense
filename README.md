@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.png" alt="Onlineguru-AI tutor Banner" width="100%"/>
+  <img src="./banner.png" alt="Study Sense-AI tutor Banner" width="100%"/>
 </div>
 
 # 🧠 Onlineguru-AI tutor
